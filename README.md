@@ -2,7 +2,7 @@
 
 ## Brands
 
-* ### Fender Models
+* ### Fender
 
 1. Stratocaster
 7. Telecaster
@@ -10,7 +10,7 @@
 7. Jaguar
 6. Mustang
 
-* ### Gibson Models
+* ### Gibson
 
 1. Les Paul
 7. SG.
@@ -25,7 +25,6 @@
 3. Mockingbird
 4. Beast
 5. Stealth
-
 
 
 * ### Gretsch
